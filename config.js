@@ -16,3 +16,4 @@ window.SSR_CONFIG = {
     {id:"manure",name:"Farm Manure",category:"farm",desc:"Ask about quantity, packing and transport.",price:null,unit:"per bag / load",icon:"🌱"}
   ]
 };
+
