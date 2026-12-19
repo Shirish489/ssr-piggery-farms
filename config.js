@@ -3,7 +3,7 @@ window.SSR_CONFIG = {
   farmName: "SSR Piggery Farm",
   tagline: "Committed to Quality, Driven by Care.",
   // Use country code + number, digits only. Example: 919876543210
-  whatsappNumber: "91XXXXXXXXXX",
+  whatsappNumber: "916304111753",
   // Optional UPI ID, e.g. yourname@bank. Keep blank until verified.
   upiId: "",
   // Add confirmed prices in rupees. Leave null to show "Price on request".
