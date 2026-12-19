@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173c2b">
+<title>SSR Piggery Farm | Farm Direct Pork & Livestock</title>
+<meta name="description" content="SSR Piggery Farm — farm-direct pork, piglets and breeding stock. Committed to Quality, Driven by Care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">SSR</span><span><b>SSR PIGGERY FARM</b><small>Committed to Quality, Driven by Care.</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#why">Our Farm</a><a href="#livestock">Livestock & Bulk</a><a href="#contact">Contact</a></nav>
+  <button class="cart-open" id="openCart">Basket <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">FARM DIRECT · TELANGANA</p>
+    <h1>Good care on the farm.<br><em>Quality on your table.</em></h1>
+    <p>Explore farm-fresh pork, healthy piglets and breeding stock directly from SSR Piggery Farm. Contact us for current availability and prices.</p>
+    <div class="hero-actions"><a class="btn primary" href="#shop">Explore Products</a><a class="btn light" href="#livestock">Piglets & Wholesale</a></div>
+    <div class="trust"><span>✓ Farm-direct supply</span><span>✓ Order assistance on WhatsApp</span><span>✓ Retail & bulk enquiries</span></div>
+  </div>
+  <div class="hero-photo"><div class="photo-label"><b>SSR</b><span>Farm to customer</span></div></div>
+</section>
+<section class="dispatch">
+ <div><small>ORDER OPTIONS</small><b>Home delivery</b><span>Confirm service area with our team</span></div>
+ <div><small>FARM PICKUP</small><b>Direct collection</b><span>By prior arrangement</span></div>
+ <div><small>WHOLESALE</small><b>Bulk supply</b><span>For shops, hotels & caterers</span></div>
+</section>
+<section class="section" id="shop">
+ <div class="section-head"><div><p class="eyebrow">SHOP SSR</p><h2>Our farm products</h2><p>Availability and final pricing are confirmed by the farm.</p></div><input id="search" class="search" placeholder="Search products…"></div>
+ <div class="filters" id="filters">
+  <button class="filter active" data-filter="all">All products</button><button class="filter" data-filter="pork">Fresh pork</button><button class="filter" data-filter="livestock">Piglets & breeders</button><button class="filter" data-filter="farm">Farm products</button>
+ </div>
+ <div class="products" id="products"></div>
+</section>
+<section class="why" id="why">
+ <div class="why-image"></div><div class="why-copy"><p class="eyebrow">OUR COMMITMENT</p><h2>Care at every stage.</h2><p>At SSR Piggery Farm, we focus on responsible animal care, clean farm practices and dependable customer service.</p>
+ <div class="values"><div><b>01 / Animal care</b><span>Daily attention to animal welfare and farm management.</span></div><div><b>02 / Farm hygiene</b><span>Routine cleaning and biosecurity practices.</span></div><div><b>03 / Direct communication</b><span>Talk to our team about stock, weights and availability.</span></div></div></div>
+</section>
+<section class="section livestock" id="livestock"><p class="eyebrow">FARM & BUSINESS ENQUIRIES</p><h2>Looking for piglets or bulk supply?</h2><p>Send your requirement for weaned piglets, breeding animals, pork in bulk or farm manure. Our team will confirm availability, pricing and transport arrangements.</p>
+ <form id="quoteForm" class="quote-form"><input required name="name" placeholder="Your name / business"><input required name="phone" placeholder="Phone / WhatsApp number"><select name="type"><option>Weaned piglets</option><option>Breeding stock</option><option>Fresh pork wholesale</option><option>Farm manure</option><option>Other enquiry</option></select><input required name="quantity" placeholder="Quantity / requirement"><button class="btn primary" type="submit">Send enquiry on WhatsApp</button></form>
+</section>
+<section class="contact" id="contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Talk to SSR Piggery Farm.</h2><p>For today's stock, pricing, delivery availability and farm visits, contact our team.</p></div><div class="contact-actions"><a class="btn primary" id="contactWhatsApp" href="#">WhatsApp the farm</a><span id="phoneDisplay">Add your farm phone number in config.js</span><span>Telangana, India</span></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">SSR</span><span><b>SSR PIGGERY FARM</b><small>Committed to Quality, Driven by Care.</small></span></a><span>© <span id="year"></span> SSR Piggery Farm. All rights reserved.</span></footer>
+
+<div class="shade" id="shade"></div>
+<aside class="cart" id="cart" aria-label="Shopping basket">
+ <div class="cart-head"><div><small>YOUR ORDER</small><h3>Shopping basket</h3></div><button id="closeCart" class="x">×</button></div>
+ <div id="cartItems" class="cart-items"><p class="empty">Your basket is empty.</p></div>
+ <div class="cart-bottom"><div class="total"><span>Estimated total</span><b id="cartTotal">Price on confirmation</b></div>
+ <p class="fine">Final price, stock and delivery charges are confirmed by SSR Piggery Farm before your order is accepted.</p>
+ <form id="checkoutForm"><input required name="customer" placeholder="Full name"><input required name="mobile" inputmode="tel" placeholder="10-digit phone number"><select name="delivery"><option>Farm pickup (confirm timing)</option><option>Home delivery (confirm area)</option></select><select name="payment"><option>UPI (details shared by farm)</option><option>Cash on delivery / pickup</option></select><button class="btn primary full" type="submit">Place order request on WhatsApp</button></form></div>
+</aside>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
