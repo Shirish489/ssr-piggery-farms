@@ -4,7 +4,7 @@ export const APP_CONFIG = {
   farmName: 'SSR Piggery Farm',
   tagline: 'Farm-Direct Hygienic Pork, Marinated Cuts & Breeding Stock',
   whatsappNumber: '916304111753', // Replace with your 12-digit WhatsApp number
-  upiId: '',          // Replace with your UPI ID for prepaid orders
+  upiId: 'shirishreddy1279@ibl',          // Replace with your UPI ID for prepaid orders
   currency: '₹'
 };
 
